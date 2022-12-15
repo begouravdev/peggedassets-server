@@ -1,6 +1,5 @@
 node_modules
 .webpack
-.env
 .serverless
 imported-db
 docker
@@ -16,3 +15,7 @@ src/testGetPeggedChart.ts
 src/adapters/peggedAssets/historical/
 package-lock.json
 src/adapters/peggedAssets/storeCoinGeckoPriceHistory.ts
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat

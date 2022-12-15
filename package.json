@@ -13,7 +13,7 @@
     "test:watch": "jest --watch",
     "prebuild": "npx ts-node src/cli/buildRequires.ts",
     "pretest": "npm run prebuild",
-    "build": "sls package",
+    "build": "node init && sls package",
     "updateAdapters": "cd DefiLlama-Adapters && git pull",
     "fillOld": "set AWS_REGION='eu-central-1' && set tableName='prod-stablecoins-table' && npx ts-node src/cli/fillOld.ts",
     "fillLast": "export AWS_REGION='eu-central-1' && export tableName='prod-stablecoins-table' && npx ts-node src/cli/fillLast.ts"
@@ -36,7 +36,7 @@
     "jest-dynalite": "^3.3.1",
     "mysql": "^2.18.1",
     "nodemon": "^2.0.7",
-	"limiter": "2.1.0",
+    "limiter": "2.1.0",
     "prettier": "^2.2.1",
     "serverless": "^2.31.0",
     "serverless-esbuild": "^1.26.1",
